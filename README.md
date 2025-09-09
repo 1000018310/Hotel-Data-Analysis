@@ -56,6 +56,6 @@ The project includes raw & cleaned datasets, SQL queries, Python scripts for pre
 
 ---
 
-👨‍💻 **Author:** Shivam Kumar Sharma  
-📧 Email: shivamworld0@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/shivam-sharma-7a8ba820b) | [GitHub](https://github.com/shivamworld0)
+👨‍💻 **Author:** PRINCE PAL  
+📧 Email: palaryan157@gmail.com  
+🔗 [LinkedIn](www.linkedin.com/in/princepalofficial01) | [GitHub](https://github.com/1000018310)
